@@ -1,0 +1,5 @@
+cd /d D:\wseno\Documents\FinalProjectRangkaianDigital 
+iverilog -g2012 -o sim src\top.v test\tb.v
+vvp sim 
+gtkwave tb.vcd 
+yosys -p "read_verilog -sv src/top.v; hierarchy -top top; proc; flatten; opt; show -format svg -prefix rtl top"

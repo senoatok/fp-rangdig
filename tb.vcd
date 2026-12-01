@@ -1,0 +1,222 @@
+$date
+	Tue Dec 01 14:00:32 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb $end
+$var wire 7 ! kiri [6:0] $end
+$var wire 7 " kanan [6:0] $end
+$var reg 1 # clk $end
+$var reg 1 $ clr_n $end
+$var integer 32 % errors [31:0] $end
+$var integer 32 & i [31:0] $end
+$scope module uut $end
+$var wire 1 # clk $end
+$var wire 1 $ clr_n $end
+$var wire 1 ' s1 $end
+$var wire 1 ( s2 $end
+$var wire 1 ) s3 $end
+$var wire 1 * s4 $end
+$var wire 1 + s5 $end
+$var wire 1 , s6 $end
+$var wire 7 - seg_kiri [6:0] $end
+$var wire 7 . seg_kanan [6:0] $end
+$var wire 1 / q1 $end
+$var wire 1 0 q0 $end
+$scope module ff0 $end
+$var wire 1 # clk $end
+$var wire 1 $ clr_n $end
+$var wire 1 1 j $end
+$var wire 1 2 k $end
+$var reg 1 0 q $end
+$upscope $end
+$scope module ff1 $end
+$var wire 1 # clk $end
+$var wire 1 $ clr_n $end
+$var wire 1 0 j $end
+$var wire 1 0 k $end
+$var reg 1 / q $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+12
+11
+x0
+x/
+bx1 .
+bx1xxxx -
+x,
+x+
+x*
+x)
+x(
+x'
+bx &
+b0 %
+0$
+0#
+bx1 "
+bx1xxxx !
+$end
+#5000
+1#
+#10000
+1+
+b11111 "
+b11111 .
+b110000 !
+b110000 -
+1,
+1(
+0*
+0)
+0'
+00
+0/
+0#
+#12000
+1$
+#15000
+b0 &
+1#
+#20000
+b111101 !
+b111101 -
+b110011 "
+b110011 .
+0,
+0+
+1*
+1'
+10
+0#
+#21000
+b1 &
+#25000
+1#
+#30000
+b1111011 "
+b1111011 .
+b1111001 !
+b1111001 -
+0*
+1+
+00
+1/
+0#
+#31000
+b10 &
+#35000
+1#
+#40000
+b1101101 "
+b1101101 .
+b1011011 !
+b1011011 -
+1,
+0(
+1)
+10
+0#
+#41000
+b11 &
+#45000
+1#
+#50000
+b11111 "
+b11111 .
+b110000 !
+b110000 -
+1(
+1+
+0)
+0'
+00
+0/
+0#
+#51000
+b100 &
+#55000
+1#
+#60000
+b111101 !
+b111101 -
+b110011 "
+b110011 .
+0,
+0+
+1*
+1'
+10
+0#
+#61000
+b101 &
+#65000
+1#
+#70000
+b1111011 "
+b1111011 .
+b1111001 !
+b1111001 -
+0*
+1+
+00
+1/
+0#
+#71000
+b110 &
+#75000
+1#
+#80000
+b1101101 "
+b1101101 .
+b1011011 !
+b1011011 -
+1,
+0(
+1)
+10
+0#
+#81000
+b111 &
+#85000
+1#
+#90000
+b11111 "
+b11111 .
+b110000 !
+b110000 -
+1(
+1+
+0)
+0'
+00
+0/
+0#
+#91000
+b1000 &
+#95000
+1#
+#100000
+b111101 !
+b111101 -
+b110011 "
+b110011 .
+0,
+0+
+1*
+1'
+10
+0#
+#101000
+b1001 &
