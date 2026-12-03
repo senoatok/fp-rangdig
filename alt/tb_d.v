@@ -4,8 +4,7 @@ module tb_d;
   wire [6:0] kiri, kanan;
   top_d uut(.clk(clk), .clr_n(clr_n), .seg_kiri(kiri), .seg_kanan(kanan));
 
-  always #5 clk = ~clk;   // periode 10 ns, tepi naik di 5, 15, 25, ... ns
-
+  always #5 clk = ~clk;   
   reg [6:0] exp_l [0:3];
   reg [6:0] exp_r [0:3];
   integer i, errors;
@@ -29,16 +28,14 @@ module tb_d;
     errors = 0;
     $dumpfile("tb_d.vcd"); $dumpvars(0, tb_d);
 
-    // Bagian 1: reset ditahan melewati tepi naik pertama (5 ns), lalu dilepas
     #12 clr_n = 1;
-    #1;                                 // t = 13 ns
-    // Bagian 2: urutan state, dicek 1 ns setelah tiap tepi naik
+    #1;                                 
+
     for (i = 0; i < 9; i = i + 1) begin
       cek(i % 4);
       @(posedge clk); #1;
     end
-    // Bagian 3: tes reset asinkron. Reset ditekan di antara dua tepi clock
-    // dan output harus langsung kembali ke 1b tanpa menunggu clock.
+
     #2 clr_n = 0;
     #1 cek(0);
     #2 clr_n = 1;
