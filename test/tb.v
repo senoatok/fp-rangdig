@@ -11,10 +11,10 @@
     integer i, errors;
 
     initial begin
-      exp_l[0]=7'b0110000; exp_r[0]=7'b0011111; // 1 b
-      exp_l[1]=7'b0111101; exp_r[1]=7'b0110011; // d 4
-      exp_l[2]=7'b1111001; exp_r[2]=7'b1111011; // 3 9
-      exp_l[3]=7'b1011011; exp_r[3]=7'b1101101; // 5 2
+      exp_l[0]=7'b0110000; exp_r[0]=7'b0011111; 
+      exp_l[1]=7'b0111101; exp_r[1]=7'b0110011;
+      exp_l[2]=7'b1111001; exp_r[2]=7'b1111011; 
+      exp_l[3]=7'b1011011; exp_r[3]=7'b1101101; 
       errors = 0;
       $dumpfile("tb.vcd"); $dumpvars(0, tb);
 
